@@ -177,3 +177,16 @@ The solution restores FUSE 2 compatibility while keeping the existing FUSE 3 ins
 **Author:** Nozrth
 
 **Repository:** packettracer-kali-libfuse-fix
+
+## Acknowledgments
+
+- **OpenAI ChatGPT:** Assisted with troubleshooting, package compatibility verification, and documentation updates.
+
+  https://chatgpt.com/
+
+
+
+
+
+
+
